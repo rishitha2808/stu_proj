@@ -1,0 +1,7 @@
+<h2>Student List</h2>
+<a href="/add/">Add Student</a>
+<ul>
+    {% for student in students %}
+        <li>{{ student.name }} - {{ student.course }}</li>
+    {% endfor %}
+</ul>
